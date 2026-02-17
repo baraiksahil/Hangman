@@ -1,7 +1,8 @@
 import "./App.css";
+import TextInputFormContainer from "./components/TextInputForm/TextInputFormContainer";
 
 function App() {
-  return <h1>Hello</h1>;
+  return <TextInputFormContainer />;
 }
 
 export default App;
