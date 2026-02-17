@@ -1,16 +1,23 @@
 import { useState } from "react";
 import TextInputForm from "./TextInputForm";
+import { useNavigate } from "react-router-dom";
 
 function TextInputFormContainer() {
   const [inputType, setInputType] = useState("text");
+  const [value, setValue] = useState("");
+  const navigate = useNavigate("");
   function handleFormSubmit(event) {
     event.preventDefault();
-    console.log("Form Submit");
+    console.log("Form Submit", value);
+    setTimeout(() => {
+      if (value) navigate("/play");
+    }, 2000);
   }
 
   function handleTextInputChange(event) {
     console.log("Text input change");
     console.log(event.target.value);
+    setValue(event.target.value);
   }
 
   function handleShowHideClick() {
