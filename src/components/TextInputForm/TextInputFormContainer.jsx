@@ -10,7 +10,14 @@ function TextInputFormContainer() {
     event.preventDefault();
     console.log("Form Submit", value);
     setTimeout(() => {
-      if (value) navigate("/play");
+      // to sent data from url in form of query params
+      // if (value) navigate(`/play?text=${value}`);
+      // to sent data using path params
+      // navigate(`/play/${value}`);
+      // normal routing
+      // navigate("/play");
+      // by using useNavigator
+      navigate("/play", { state: { wordSelected: value } });
     }, 2000);
   }
 

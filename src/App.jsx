@@ -7,6 +7,8 @@ function App() {
   return (
     <Routes>
       <Route path="/play" element={<PlayGame />} />
+      {/*By using path*/}
+      {/* <Route path="/play/:text" element={<PlayGame />} /> */}
       <Route path="/start" element={<StartGame />} />
     </Routes>
   );
